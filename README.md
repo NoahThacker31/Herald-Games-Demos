@@ -12,6 +12,7 @@ Each game's branch contains its documentation and a version history. Executables
 | --- | --- | --- |
 | Sorcerer's Sanctum | [sorcerers-sanctum](../../tree/sorcerers-sanctum) | [Releases](../../releases?q=sorcerers-sanctum&expanded=true) |
 | King of Tokyo - Godzilla | [king-of-tokyo-godzilla](../../tree/king-of-tokyo-godzilla) | [Latest build and download](../../tree/king-of-tokyo-godzilla#latest-demo) · [Releases](../../releases?q=king-of-tokyo-godzilla&expanded=true) |
+| Pokemon TCG Adventures: Kanto | [Pokemon-TCG-Adventure-Kanto](../../tree/Pokemon-TCG-Adventure-Kanto) | [Latest build and download](../../tree/Pokemon-TCG-Adventure-Kanto#download) · [Releases](../../releases?q=Pokemon-TCG-Adventure-Kanto&expanded=true) |
 
 Different releases represent different free demo builds. Read the release notes and include the full version/build identifier with feedback.
 
@@ -24,5 +25,9 @@ You can also [open a GitHub issue](../../issues). Please name the game and versi
 ## About Sorcerer's Sanctum
 
 Sorcerer's Sanctum is an unofficial, non-commercial Sorcery: Contested Realm practice application. Sorcery: Contested Realm and its associated cards, artwork, trademarks and game materials belong to their respective rights holders, including Erik's Curiosa Limited. Herald Games, LLC does not claim ownership of those materials. This demo is not an official Sorcery product.
+
+## About Pokemon TCG Adventures: Kanto
+
+Pokemon TCG Adventures: Kanto is an unofficial, non-commercial Pokémon Trading Card Game fan adventure. The Windows portable alpha includes all game artwork, fonts and music; no separate asset downloads are needed. Pokémon, the trading cards, characters, artwork and trademarks belong to their respective owners. Herald Games, LLC does not claim ownership of those materials. This game is not an official Pokémon product.
 
 Copyright © 2026 Herald Games, LLC. All rights reserved in original Herald Games software and materials.
