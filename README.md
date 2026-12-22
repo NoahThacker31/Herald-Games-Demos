@@ -4,7 +4,7 @@ Published by **Herald Games, LLC**.
 
 ## Download
 
-Version **0.1.0**, alpha build **2**. [Download the Windows portable executable](https://github.com/NoahThacker31/Herald-Games-Demos/releases/tag/Pokemon-TCG-Adventure-Kanto-v0.1.0-build.2). Download the .exe asset and run it; no Git, Node.js, source checkout or separate asset downloads are needed. All game artwork, fonts and music are included. The game is currently packaged for Windows.
+Version **0.2.0**, alpha build **4**. [Download the Windows portable executable](https://github.com/NoahThacker31/Herald-Games-Demos/releases/tag/Pokemon-TCG-Adventure-Kanto-v0.2.0-build.4). Download the .exe asset and run it; no Git, Node.js, source checkout or separate asset downloads are needed. All game artwork, fonts and music are included. The game is currently packaged for Windows.
 
 The executable is attached to the GitHub Release linked above. This game branch contains download documentation and release history. SHA256SUMS.txt is included with each release. Previous builds remain in [Releases](https://github.com/NoahThacker31/Herald-Games-Demos/releases?q=Pokemon-TCG-Adventure-Kanto&expanded=true) and releases.json.
 

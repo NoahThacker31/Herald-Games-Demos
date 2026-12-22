@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.2.0",
+    "build": "4",
+    "tag": "Pokemon-TCG-Adventure-Kanto-v0.2.0-build.4",
+    "url": "https://github.com/NoahThacker31/Herald-Games-Demos/releases/tag/Pokemon-TCG-Adventure-Kanto-v0.2.0-build.4",
+    "publishedAt": "2026-12-22T09:37:56.379Z"
+  },
+  {
     "version": "0.1.0",
     "build": "2",
     "tag": "Pokemon-TCG-Adventure-Kanto-v0.1.0-build.2",
